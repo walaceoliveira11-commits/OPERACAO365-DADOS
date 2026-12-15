@@ -18,6 +18,24 @@
    "status": "confirmado",
    "inscricao": "14/12/2026 16:52",
    "numero": 1
+  },
+  {
+   "id": "pmxp4xgpjze0u",
+   "nome": "Danylo Mendes",
+   "apelido": "Danylo",
+   "idade": "33",
+   "opcao": "kit",
+   "tamanho": "M",
+   "atividades": [
+    "Corrida",
+    "Musculação / academia",
+    "Bicicleta"
+   ],
+   "forma": "Pix",
+   "pago": false,
+   "status": "confirmado",
+   "inscricao": "15/12/2026 17:09",
+   "numero": 2
   }
  ],
  "atividades": [],
