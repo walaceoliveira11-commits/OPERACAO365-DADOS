@@ -36,6 +36,26 @@
    "status": "confirmado",
    "inscricao": "15/12/2026 17:09",
    "numero": 2
+  },
+  {
+   "id": "pmxp5zky8wpzd",
+   "nome": "REMILSON NUNES FERREIRA",
+   "apelido": "Remilson",
+   "idade": "62",
+   "opcao": "kit",
+   "tamanho": "G",
+   "atividades": [
+    "Caminhada",
+    "Corrida",
+    "Musculação / academia",
+    "Bicicleta",
+    "Funcional"
+   ],
+   "forma": "Pix",
+   "pago": false,
+   "status": "confirmado",
+   "inscricao": "15/12/2026 17:38",
+   "numero": 3
   }
  ],
  "atividades": [],
