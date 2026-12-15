@@ -59,5 +59,13 @@
   }
  ],
  "atividades": [],
- "presencas": []
+ "presencas": [
+  {
+   "pid": "pmxnowcpdd5sz",
+   "distancia": "10 km",
+   "modo": "Corrida",
+   "obs": "",
+   "ts": 1797367273097
+  }
+ ]
 }
