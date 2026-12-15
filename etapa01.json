@@ -56,6 +56,26 @@
    "status": "confirmado",
    "inscricao": "15/12/2026 17:38",
    "numero": 3
+  },
+  {
+   "id": "pmxp63dllx5c2",
+   "nome": "Antonio Batista do Nascimento Neto",
+   "apelido": "Neto",
+   "idade": "40",
+   "opcao": "kit",
+   "tamanho": "G",
+   "atividades": [
+    "Caminhada",
+    "Corrida",
+    "Musculação / academia",
+    "Esporte (futebol, vôlei, etc.)",
+    "Outra atividade"
+   ],
+   "forma": "Pix",
+   "pago": false,
+   "status": "confirmado",
+   "inscricao": "15/12/2026 17:41",
+   "numero": 4
   }
  ],
  "atividades": [],
