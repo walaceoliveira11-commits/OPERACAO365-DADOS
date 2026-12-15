@@ -76,6 +76,24 @@
    "status": "confirmado",
    "inscricao": "15/12/2026 17:41",
    "numero": 4
+  },
+  {
+   "id": "pmxpasiyj8blt",
+   "nome": "JULIANA DE OLIVEIRA",
+   "apelido": "Juliana",
+   "idade": "34",
+   "opcao": "kit",
+   "tamanho": "G",
+   "atividades": [
+    "Caminhada",
+    "Corrida",
+    "Musculação / academia"
+   ],
+   "forma": "Pix",
+   "pago": false,
+   "status": "confirmado",
+   "inscricao": "15/12/2026 19:53",
+   "numero": 5
   }
  ],
  "atividades": [],
