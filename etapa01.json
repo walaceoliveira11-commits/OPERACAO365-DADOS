@@ -1,0 +1,25 @@
+{
+ "participantes": [
+  {
+   "id": "pmxnowcpdd5sz",
+   "nome": "Walace Neves de Oliveira",
+   "apelido": "Walace Oliveira",
+   "idade": "33",
+   "opcao": "kit",
+   "tamanho": "G",
+   "atividades": [
+    "Caminhada",
+    "Corrida",
+    "Musculação / academia",
+    "Bicicleta"
+   ],
+   "forma": "Pix",
+   "pago": false,
+   "status": "confirmado",
+   "inscricao": "14/12/2026 16:52",
+   "numero": 1
+  }
+ ],
+ "atividades": [],
+ "presencas": []
+}
