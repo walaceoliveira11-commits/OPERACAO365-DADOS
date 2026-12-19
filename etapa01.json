@@ -94,6 +94,26 @@
    "status": "confirmado",
    "inscricao": "15/12/2026 19:53",
    "numero": 5
+  },
+  {
+   "id": "pmxuh0y5fnxfr",
+   "nome": "Rayssa Bibiana Ferreira Martins",
+   "apelido": "Rayssa",
+   "idade": "36",
+   "opcao": "semkit",
+   "tamanho": "",
+   "atividades": [
+    "Caminhada",
+    "Corrida",
+    "Musculação / academia",
+    "Bicicleta",
+    "Dança"
+   ],
+   "forma": "Pix",
+   "pago": false,
+   "status": "confirmado",
+   "inscricao": "19/12/2026 10:46",
+   "numero": 6
   }
  ],
  "atividades": [],
