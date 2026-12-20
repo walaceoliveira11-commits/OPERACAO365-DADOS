@@ -114,6 +114,22 @@
    "status": "confirmado",
    "inscricao": "19/12/2026 10:46",
    "numero": 6
+  },
+  {
+   "id": "pmxvuf7gl0vz4",
+   "nome": "Zenilton augusto neves",
+   "apelido": "Zenilton",
+   "idade": "47",
+   "opcao": "semkit",
+   "tamanho": "",
+   "atividades": [
+    "Corrida"
+   ],
+   "forma": "Pix",
+   "pago": false,
+   "status": "confirmado",
+   "inscricao": "20/12/2026 09:49",
+   "numero": 7
   }
  ],
  "atividades": [],
